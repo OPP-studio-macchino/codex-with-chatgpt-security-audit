@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "audit_status": "AUDIT_REQUEST_PREPARED",
+  "prepared_at": "2026-08-31",
+  "repository": "https://github.com/OPP-studio-macchino/codex-with-chatgpt",
+  "owner": "OPP-studio-macchino",
+  "name": "codex-with-chatgpt",
+  "branch_context": "main",
+  "commit": "febf57338d4cd4c340fe8438b57b0de8a69f6996",
+  "commit_url": "https://github.com/OPP-studio-macchino/codex-with-chatgpt/commit/febf57338d4cd4c340fe8438b57b0de8a69f6996",
+  "source_copied_here": false,
+  "independent_audit_complete": false,
+  "live_openai_tunnel_e2e_verified": false
+}
